@@ -1,0 +1,3 @@
+# The owner presses the buttons first, AIRI later
+
+Steam's agreement bans bots and scripts in any manner, with no exception for single-player games. So the first version only looks: AIRI picks and talks, and the owner presses the buttons. She still makes every choice, and each match leaves a record of the table, her pick, the owner's move, and the result. That record is what phase 2, where AIRI presses the buttons herself, learns from and is tested against. The cost is that the owner has to sit through each match, and the program must recognise a move it didn't make. Phase 2 starts only when the owner has chosen the account and accepted its risk.
